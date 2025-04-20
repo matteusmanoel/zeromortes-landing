@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "keen-slider/keen-slider.min.css";
+
+/* Fontes personalizadas */
+@font-face {
+  font-family: "Telegraf";
+  src: url("/fonts/telegraf/PPTelegraf-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Telegraf";
+  src: url("/fonts/telegraf/PPTelegraf-UltraBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Telegraf";
+  src: url("/fonts/telegraf/PPTelegraf-UltraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cores base como CSS custom properties */
+:root {
+  --primary: #ffbf28;
+  --dark: #4a4c4d;
+  --danger: #ef3f3c;
+  --light: #ffffff;
+  --black: #000000;
+  --background: var(--primary);
+  --foreground: var(--black);
+}
+
+/* Tema escuro */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffbf28;
+    --foreground: var(--primary);
+  }
+}
+
+/* Body base */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: "Telegraf", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.instagram {
+  background-color: white;
+}
+
+.section-gradient {
+  background: linear-gradient(90deg, #4b4c4d, #a6a6a8);
+}
+
+.hero-cheese-bg {
+  background-image: url("/icons/liquid-cheese.svg");
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+}
